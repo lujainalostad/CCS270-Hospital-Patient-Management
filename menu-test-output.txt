@@ -1,0 +1,89 @@
+
+===== HOSPITAL PATIENT MANAGEMENT SYSTEM =====
+1. Add Patient
+2. Search Patient
+3. Delete Patient
+4. Display All Patients
+5. Exit
+Enter your choice: 
+Choose Data Structure:
+1. Binary Search Tree (BST)
+2. Hash Table
+Enter your choice: 
+--- Add New Patient ---
+Enter Patient ID: Enter Patient Name: Enter Patient Age: Enter Gender: Enter Diagnosis: Enter Contact Number: Patient added successfully.
+
+===== HOSPITAL PATIENT MANAGEMENT SYSTEM =====
+1. Add Patient
+2. Search Patient
+3. Delete Patient
+4. Display All Patients
+5. Exit
+Enter your choice: 
+Choose Data Structure:
+1. Binary Search Tree (BST)
+2. Hash Table
+Enter your choice: 
+--- Search Patient ---
+Enter Patient ID: 
+Patient Found:
+Patient ID: 101
+Name: Test Patient
+Age: 20
+Gender: Test
+Diagnosis: Fictional
+Contact Number: 00000000
+
+===== HOSPITAL PATIENT MANAGEMENT SYSTEM =====
+1. Add Patient
+2. Search Patient
+3. Delete Patient
+4. Display All Patients
+5. Exit
+Enter your choice: 
+Choose Data Structure:
+1. Binary Search Tree (BST)
+2. Hash Table
+Enter your choice: Patient ID: 101
+Name: Test Patient
+Age: 20
+Gender: Test
+Diagnosis: Fictional
+Contact Number: 00000000
+--------------------
+
+===== HOSPITAL PATIENT MANAGEMENT SYSTEM =====
+1. Add Patient
+2. Search Patient
+3. Delete Patient
+4. Display All Patients
+5. Exit
+Enter your choice: 
+Choose Data Structure:
+1. Binary Search Tree (BST)
+2. Hash Table
+Enter your choice: 
+--- Delete Patient ---
+Enter Patient ID: Patient deleted successfully.
+
+===== HOSPITAL PATIENT MANAGEMENT SYSTEM =====
+1. Add Patient
+2. Search Patient
+3. Delete Patient
+4. Display All Patients
+5. Exit
+Enter your choice: 
+Choose Data Structure:
+1. Binary Search Tree (BST)
+2. Hash Table
+Enter your choice: 
+--- Search Patient ---
+Enter Patient ID: Patient not found.
+
+===== HOSPITAL PATIENT MANAGEMENT SYSTEM =====
+1. Add Patient
+2. Search Patient
+3. Delete Patient
+4. Display All Patients
+5. Exit
+Enter your choice: Exiting the system. Goodbye!

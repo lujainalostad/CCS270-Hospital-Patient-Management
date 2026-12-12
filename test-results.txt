@@ -1,0 +1,31 @@
+PASS: Invalid capacity rejected
+PASS: Empty search
+PASS: Empty delete
+PASS: Null insertion rejected
+PASS: Insert patient
+PASS: Search returns original record
+PASS: Duplicate ID rejected
+PASS: Colliding IDs inserted
+PASS: Different bucket inserted
+PASS: All colliding records accessible
+PASS: Missing ID in occupied bucket
+PASS: Size and load factor
+PASS: Delete middle node
+PASS: Delete tail node
+PASS: Delete head node
+PASS: Delete sole node in bucket
+PASS: Repeated delete rejected
+PASS: Reinsert deleted ID
+PASS: Negative lookup and deletion return not found
+PASS: Shared Patient rejects nonpositive ID
+PASS: Final size correct
+PASS: Capacity one handles chains
+PASS: Default constructor
+PASS: Management adds to both structures
+PASS: Management searches both structures
+PASS: Management rejects duplicates in both
+PASS: Management stores structures independently
+PASS: Management displays hash records
+PASS: Management deletes from both
+PASS: Empty display
+All 30 checks passed.
